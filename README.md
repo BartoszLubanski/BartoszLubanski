@@ -12,8 +12,9 @@ development while building toward cybersecurity long-term.
 - **Tools:** Android Studio, LabVIEW, MATLAB, Git, Linux
 
 ## 🚀 Projects
-- **[NeuroshimaHex](https://github.com/AdrianOrynski/NeuroshimaHex)** – Digital adaptation of a hex-based strategy board game built in Unreal Engine 5 with C++ (2-person team)
 - **[Progressify](https://github.com/AdrianOrynski/Progressify)** – Android LifeRPG productivity app in Kotlin — gamifies daily tasks with XP, levels and streaks. Frontend role: Jetpack Compose, MVVM, Navigation (2-person team)
+- **[GEM — Global Equity Momentum](https://github.com/BartoszLubanski/global-equity-momentum)** – Solo Android app automating a momentum investment strategy. Kotlin, Jetpack Compose, MVVM, Room, WorkManager, Glance
+- **[NeuroshimaHex](https://github.com/AdrianOrynski/NeuroshimaHex)** – Digital adaptation of a hex-based strategy board game built in Unreal Engine 5 with C++ (2-person team)
 - **[Tiny NON-Epic Dungeons](https://github.com/AdrianOrynski/PyGameProjekt)** – 2D dungeon crawler game in Python/PyGame (5-person team)
 
 ## 🔐 Interests
